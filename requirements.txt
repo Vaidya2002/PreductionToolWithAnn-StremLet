@@ -1,7 +1,7 @@
 # To install Package :- pip install -r requirements.txt
 
 ipykernel
-numpy
+numpy<2
 pandas
 matplotlib
 seaborn
